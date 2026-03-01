@@ -1,0 +1,29 @@
+Indian Income Tax Knowledge Base (2024-25)
+
+Old Regime Slabs:
+0 – 2.5L : 0%
+2.5L – 5L : 5%
+5L – 10L : 20%
+Above 10L : 30%
+
+New Regime Slabs:
+0 – 3L : 0%
+3L – 6L : 5%
+6L – 9L : 10%
+9L – 12L : 15%
+12L – 15L : 20%
+Above 15L : 30%
+
+Section 80C:
+Maximum deduction ₹1.5 lakh.
+Includes LIC, PPF, ELSS, EPF.
+
+Section 80D:
+Health insurance deduction.
+₹25,000 (self & family)
+₹50,000 for senior citizens.
+
+Standard Deduction:
+₹50,000 allowed under both regimes.
+
+Indian tax laws governed by Income Tax Act 1961.

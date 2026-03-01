@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Tax Filing System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+    <h1>AI Tax Filing System 💰</h1>
+
+    <div class="section">
+        <div class="card">
+            <h2>Tax Calculator</h2>
+
+            <input type="number" id="salary" placeholder="Enter Salary">
+            <input type="number" id="deduction80c" placeholder="80C Deduction">
+            <input type="number" id="deduction80d" placeholder="80D Deduction">
+
+            <button onclick="calculateTax()">Calculate Tax</button>
+
+            <div id="result" class="result-box"></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="card">
+            <h2>AI Tax Assistant 🤖</h2>
+
+            <div id="chatBox" class="chat-box"></div>
+
+            <input type="text" id="userQuestion" placeholder="Ask about your tax...">
+            <button onclick="askAI()">Ask AI</button>
+        </div>
+    </div>
+</div>
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
